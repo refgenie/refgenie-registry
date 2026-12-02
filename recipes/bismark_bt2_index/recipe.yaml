@@ -1,5 +1,5 @@
 name: bismark_bt2_index
-version: 0.0.3
+version: 0.0.4
 output_asset_class: bismark_bt2_index
 description: |
   Genome index for Bisulfite-Seq applications, produced by
@@ -17,7 +17,7 @@ input_assets:
     description: fasta asset for genome
     colocate:
       - source_key: fasta
-docker_image: quay.io/biocontainers/bismark:3.1.0--hfa8f182_0
+docker_image: quay.io/biocontainers/bismark:3.6.0--hfa8f182_0
 command_templates:
   # `--bowtie2` became the DEFAULT in bismark 3.x, but the flag is still
   # accepted and still means bowtie2. Kept explicit on purpose: this recipe
