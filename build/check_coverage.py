@@ -139,7 +139,7 @@ def main(argv: list[str] | None = None) -> int:
         if digest is None:
             continue
         try:
-            assets, _aliases = rg.asset.list_all(genome_digests=[digest])
+            assets = rg.asset.list_all(genome_digests=[digest]).assets
         except Exception as exc:  # noqa: BLE001
             print(f"  WARNING: could not list assets for {genome}: {exc}")
             continue

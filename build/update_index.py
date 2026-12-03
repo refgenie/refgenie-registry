@@ -83,7 +83,7 @@ def _iso8601(dt) -> str | None:
 
 def write_index(rg, index_dir: Path) -> int:
     """Write index entries for every built asset. Returns the count written."""
-    asset_data, _aliases = rg.asset.list_all(include_seek_keys=True)
+    asset_data = rg.asset.list_all(include_seek_keys=True).assets
     written = 0
 
     for genome_digest, asset_strings in asset_data.items():

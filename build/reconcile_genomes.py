@@ -215,7 +215,7 @@ def catalog_groups(rg, genome_name: str) -> set[str] | None:
     """Asset group names the catalog holds for ``genome_name``; None if it does not resolve."""
     try:
         digest = rg.alias.resolve(genome_name)
-        assets, _ = rg.asset.list_all(genome_digests=[digest])
+        assets = rg.asset.list_all(genome_digests=[digest]).assets
     except Exception:  # noqa: BLE001 - unresolvable reads as "not registered"
         return None
     return {entry.split(":", 1)[0] for entry in assets.get(digest, [])}
