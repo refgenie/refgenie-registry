@@ -34,7 +34,7 @@ Key paths (from `infra/rivanna/env.sh`):
 | Build catalog | `/project/shefflab/brickyard/results_pipeline/refgenie/catalog/refgenie_build.sqlite` |
 | DB config | `.../catalog/refgenie_build_db_config.yaml` |
 | Asset S3 prefix | `s3://refgenie/assets` |
-| Working `aws` (host aws is broken) | `/apps/software/standard/core/awscli/2.35.13/bin` |
+| Working `aws` (host aws is broken) | `/apps/software/standard/core/awscli/2.42.3/bin` |
 | Deployed `refgenie` (editable) | `~/envs/refgenie-build/bin/refgenie` → `~/deploy/refgenie` |
 
 ## Prerequisites
@@ -199,7 +199,7 @@ refresh (so index/ never advertises an asset that isn't in S3).
 ```
 GEN=<genome_digest>      # e.g. R64-1-1 = ia9g4Myony-xxLsSc7eQOC_NdClGgPGu
 export AWS_PROFILE=refgenie
-export PATH=/apps/software/standard/core/awscli/2.35.13/bin:$PATH
+export PATH=/apps/software/standard/core/awscli/2.42.3/bin:$PATH
 aws s3 ls s3://refgenie/assets/$GEN/<asset_group>/    # expect {content_digest}.tgz, NOT {name}.tgz
 ```
 

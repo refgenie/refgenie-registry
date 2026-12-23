@@ -63,7 +63,7 @@ export AWS_PROFILE=refgenie
 # wipes the interactive session PATH. run_builds.sh sources this file in plain
 # bash (both the real mobot nightly and the canaries), so the prepend belongs
 # there where $PATH expands correctly and yoke never sees it.
-export REFGENIE_AWS_BINDIR=/apps/software/standard/core/awscli/2.35.13/bin
+export REFGENIE_AWS_BINDIR=/apps/software/standard/core/awscli/2.42.3/bin
 
 # Working directory for the snakemake build fan-out (snakemake's --directory).
 # Kept on brickyard, outside the git checkout, so snakemake's .snakemake/ state
