@@ -19,7 +19,9 @@ unattended: the monthly workflow opens a pull request for a person to merge.
 
 Images outside biocontainers have no such tag scheme. Their recipes are listed
 in HOLD with the reason, and skipped. A recipe that is neither biocontainers
-nor in HOLD is an error, so a new one cannot slip by unchecked.
+nor in HOLD is an error, so a new one cannot slip by unchecked. HOLD also keeps
+a biocontainers pin where it is when a new version is not worth the rebuild;
+remove the entry to take the newest version.
 
 Usage
 -----
@@ -48,6 +50,7 @@ QUAY_TAGS = "https://quay.io/api/v1/repository/biocontainers/{package}/tag/"
 HOLD = {
     "cellranger_reference": "not a biocontainers image (quay.io/xujishu/cellranger)",
     "epilog_index": "runs several tools; waits on the multi-image recipe plan",
+    "hisat2_index": "2.2.3 only adds ARM support, but would rebuild and re-store every index",
     "salmon_partial_sa_index": "runs several tools; waits on the multi-image recipe plan",
 }
 
