@@ -1,7 +1,7 @@
 genome: hg38_chr22
 genome_digest: n9fmCgylRgE0es4yn5-e7bmBx7ps9h1K
 recipe: bowtie2_index
-recipe_version: 0.0.2
+recipe_version: 0.0.3
 asset_name: 2.5.5
 asset_digest: 7862e0bf3010b46d0ddd66142a8177efa624569343a00e51c94c0798d38fd329
 build:

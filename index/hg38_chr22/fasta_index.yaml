@@ -1,7 +1,7 @@
 genome: hg38_chr22
 genome_digest: n9fmCgylRgE0es4yn5-e7bmBx7ps9h1K
 recipe: fasta_index
-recipe_version: 1.1.1
+recipe_version: 1.1.2
 asset_name: default
 asset_digest: cba9cbd51e2b81e39b6e5b3e66370adcf41a17af9a716c55b9d2d6594d3b56a7
 build:

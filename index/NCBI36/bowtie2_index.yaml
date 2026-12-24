@@ -1,7 +1,7 @@
 genome: NCBI36
 genome_digest: YfZ0rklv8KY9DCtqG0iIX16zsgbuBgmM
 recipe: bowtie2_index
-recipe_version: 0.0.2
+recipe_version: 0.0.3
 asset_name: 2.5.5
 asset_digest: e354d6a2da353167b10d4685ea50182929d57c7ca78a0cfea6d9ea6d22367fe4
 build:

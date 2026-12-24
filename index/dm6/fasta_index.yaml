@@ -1,7 +1,7 @@
 genome: dm6
 genome_digest: hFwVeJXKpWP3X-g4wmJGT-eZTa1r3Y1l
 recipe: fasta_index
-recipe_version: 1.1.1
+recipe_version: 1.1.2
 asset_name: default
 asset_digest: 435c35f859899bbc1f1b0f87615c04a0333932c63ce24efb38f11782833337b9
 build:

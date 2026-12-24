@@ -1,7 +1,7 @@
 genome: dm6
 genome_digest: hFwVeJXKpWP3X-g4wmJGT-eZTa1r3Y1l
 recipe: bowtie2_index
-recipe_version: 0.0.2
+recipe_version: 0.0.3
 asset_name: 2.5.5
 asset_digest: 6aab6941b7fcf38e7432f4c6bff242690d1dfe88892c7b7450061f4fdfc9df71
 build:

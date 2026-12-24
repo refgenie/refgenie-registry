@@ -1,7 +1,7 @@
 genome: Rnor_6.0
 genome_digest: yGaojvlgReD5Gd7T630C30BK5DVaHedb
 recipe: bowtie2_index
-recipe_version: 0.0.2
+recipe_version: 0.0.3
 asset_name: 2.5.5
 asset_digest: 4156a918429b088c949a34623ed5d626649c5b043c98259db17ecc9fc51124ce
 build:

@@ -1,7 +1,7 @@
 genome: NCBI36
 genome_digest: YfZ0rklv8KY9DCtqG0iIX16zsgbuBgmM
 recipe: fasta_index
-recipe_version: 1.1.1
+recipe_version: 1.1.2
 asset_name: default
 asset_digest: b5fda452f722131451091024c9afbc43317b51349fd52add95094a1e4ab5cd13
 build:

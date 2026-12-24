@@ -1,7 +1,7 @@
 genome: GRCh37
 genome_digest: ThZcNYiLuWWL86NdJ8dvvJG15K9mW3Fo
 recipe: bowtie2_index
-recipe_version: 0.0.2
+recipe_version: 0.0.3
 asset_name: 2.5.5
 asset_digest: 778ebf4b7b51157482282e7d2ddc7a4c8535c9baeca598499f9eb14b0247ad4a
 build:

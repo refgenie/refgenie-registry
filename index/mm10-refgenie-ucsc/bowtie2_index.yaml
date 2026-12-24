@@ -1,7 +1,7 @@
 genome: mm10-refgenie-ucsc
 genome_digest: dMjpOU7EvpeZVb0gpPoZ7prNaxOu88Ta
 recipe: bowtie2_index
-recipe_version: 0.0.2
+recipe_version: 0.0.3
 asset_name: 2.5.5
 asset_digest: 5eda96415343b378025aae20ad2394c48566180cabb83017b96680669406e509
 build:
