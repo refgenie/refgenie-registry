@@ -1,9 +1,9 @@
-updated: '2026-11-15T19:51:59Z'
+updated: '2026-12-27T10:59:26Z'
 assets:
   GRCh37:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T19:14:48Z'
       files: 2
     bwa_index:
@@ -18,7 +18,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-04T18:08:17Z'
       files: 2
     hisat2_index:
@@ -34,7 +34,7 @@ assets:
   GRCh38:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T14:52:59Z'
       files: 2
     bwa_index:
@@ -49,7 +49,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T13:04:45Z'
       files: 2
     hisat2_index:
@@ -96,7 +96,7 @@ assets:
   GRCh38-fasta-no-alt-plus-hs38d1:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T04:21:22Z'
       files: 2
     bwa_index:
@@ -111,7 +111,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-04T01:59:07Z'
       files: 2
     hisat2_index:
@@ -189,7 +189,7 @@ assets:
   GRCm38:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T20:04:51Z'
       files: 2
     bwa_index:
@@ -204,7 +204,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-04T18:06:15Z'
       files: 2
     hisat2_index:
@@ -220,7 +220,7 @@ assets:
   GRCm39:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-07-26T09:04:22Z'
       files: 2
     bwa_index:
@@ -235,7 +235,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-07-26T07:30:18Z'
       files: 2
     hisat2_index:
@@ -282,7 +282,7 @@ assets:
   NCBI36:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T19:05:23Z'
       files: 2
     bwa_index:
@@ -297,7 +297,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-04T18:06:13Z'
       files: 2
     hisat2_index:
@@ -313,7 +313,7 @@ assets:
   R64-1-1:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-07-26T07:30:25Z'
       files: 2
     bwa_index:
@@ -328,7 +328,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-07-26T07:30:25Z'
       files: 2
     hisat2_index:
@@ -344,7 +344,7 @@ assets:
   Rnor_6.0:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T03:22:43Z'
       files: 2
     bwa_index:
@@ -359,7 +359,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-04T01:59:03Z'
       files: 2
     hisat2_index:
@@ -375,7 +375,7 @@ assets:
   WBcel235-igenomes-ensembl:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-07-26T07:26:10Z'
       files: 2
     bwa_index:
@@ -390,7 +390,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-07-26T07:24:47Z'
       files: 2
     hisat2_index:
@@ -406,7 +406,7 @@ assets:
   arabidopsis_thaliana_COL-0_TAIR10:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-03T23:18:00Z'
       files: 2
     bwa_index:
@@ -421,7 +421,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-03T23:15:11Z'
       files: 2
     hisat2_index:
@@ -499,7 +499,7 @@ assets:
   dm6:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T01:56:50Z'
       files: 2
     bwa_index:
@@ -514,7 +514,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-03T23:16:30Z'
       files: 2
     hisat2_index:
@@ -525,7 +525,7 @@ assets:
   dmelanogaster:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-07-26T07:28:31Z'
       files: 2
     bwa_index:
@@ -540,7 +540,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-07-26T07:25:40Z'
       files: 2
     hisat2_index:
@@ -649,7 +649,7 @@ assets:
   hg38-ddbj:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-07-26T08:55:41Z'
       files: 2
     bwa_index:
@@ -664,7 +664,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-07-26T07:31:33Z'
       files: 2
     hisat2_index:
@@ -680,7 +680,7 @@ assets:
   hg38-primary-refgenie:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T09:33:07Z'
       files: 2
     bwa_index:
@@ -695,13 +695,13 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T07:25:53Z'
       files: 2
   hg38_chr22:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-03T23:16:13Z'
       files: 2
     bwa_index:
@@ -716,7 +716,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-03T23:15:10Z'
       files: 2
     hisat2_index:
@@ -763,7 +763,7 @@ assets:
   hg38_mm10:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T17:45:05Z'
       files: 2
     bwa_index:
@@ -778,7 +778,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-04T02:02:34Z'
       files: 2
   hg38_noalt_decoy:
@@ -836,7 +836,7 @@ assets:
   hs38d1:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T13:03:00Z'
       files: 2
     bwa_index:
@@ -851,7 +851,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T13:02:55Z'
       files: 2
     hisat2_index:
@@ -867,7 +867,7 @@ assets:
   human_alphasat:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T07:22:35Z'
       files: 2
     bwa_index:
@@ -882,7 +882,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T07:22:34Z'
       files: 2
     hisat2_index:
@@ -898,7 +898,7 @@ assets:
   human_alu:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T07:24:26Z'
       files: 2
     bwa_index:
@@ -913,7 +913,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T07:24:25Z'
       files: 2
     hisat2_index:
@@ -929,7 +929,7 @@ assets:
   human_rDNA:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T07:32:09Z'
       files: 2
     bwa_index:
@@ -944,7 +944,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T08:19:15Z'
       files: 2
     hisat2_index:
@@ -960,7 +960,7 @@ assets:
   human_repeats:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T07:21:04Z'
       files: 2
     bwa_index:
@@ -975,7 +975,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T07:21:04Z'
       files: 2
     hisat2_index:
@@ -1022,7 +1022,7 @@ assets:
   mm10-refgenie-ucsc:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-04T19:08:41Z'
       files: 2
     bwa_index:
@@ -1037,7 +1037,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-04T18:06:12Z'
       files: 2
   mm10_primary:
@@ -1095,7 +1095,7 @@ assets:
   mouse_chrM2x:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T07:30:36Z'
       files: 2
     bwa_index:
@@ -1110,7 +1110,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T08:10:51Z'
       files: 2
     hisat2_index:
@@ -1126,7 +1126,7 @@ assets:
   rCRSd:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-08-07T08:09:37Z'
       files: 2
     bwa_index:
@@ -1141,7 +1141,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T08:09:46Z'
       files: 2
     hisat2_index:
@@ -1183,7 +1183,7 @@ assets:
   sacCer3:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-11-13T08:18:51Z'
       files: 2
     bwa_index:
@@ -1198,7 +1198,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-11-13T08:18:33Z'
       files: 2
     hisat2_index:
@@ -1240,7 +1240,7 @@ assets:
   schizosaccharomyces_pombe_ENSEMBL_fungi_release_28:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-07-26T07:31:13Z'
       files: 2
     bwa_index:
@@ -1255,7 +1255,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-07-26T07:30:54Z'
       files: 2
     hisat2_index:
@@ -1302,7 +1302,7 @@ assets:
   t7:
     bowtie2_index:
       status: complete
-      recipe_version: 0.0.2
+      recipe_version: 0.0.3
       built: '2026-10-31T22:13:54Z'
       files: 2
     fasta:
@@ -1312,7 +1312,7 @@ assets:
       files: 3
     fasta_index:
       status: complete
-      recipe_version: 1.1.1
+      recipe_version: 1.1.2
       built: '2026-08-07T13:02:52Z'
       files: 2
 total_assets: 254
