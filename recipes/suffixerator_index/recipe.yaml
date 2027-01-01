@@ -1,5 +1,5 @@
 name: suffixerator_index
-version: 0.0.2
+version: 0.0.3
 output_asset_class: suffixerator_index
 description:
   Enhanced suffix array index for genomes using gt (GenomeTools) suffixerator
@@ -15,7 +15,7 @@ input_assets:
     asset_class: fasta
     default: fasta
     description: fasta asset for genome
-docker_image: quay.io/biocontainers/genometools-genometools:1.6.6--py311h21ec246_1
+docker_image: quay.io/biocontainers/genometools-genometools:1.6.7--py311hdc5b942_0
 command_templates:
   - gt suffixerator -dna -pl -tis -suf -lcp -v -showprogress -memlimit {{values.params["memlimit"]}}GB -db {{values.genome_folder}}/{{values.assets["fasta"].seek_keys_dict["fasta"]}} -indexname {{values.output_folder}}/{{values.genome_digest}}.sft
 custom_seek_keys:
